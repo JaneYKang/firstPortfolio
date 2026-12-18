@@ -1,0 +1,17 @@
+@AbapCatalog.viewEnhancementCategory: [#PROJECTION_LIST] // updated from #none
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Item Extension Structure'
+@Metadata.ignorePropagatedAnnotations: true
+
+// add extensibility Notation
+@AbapCatalog.extensibility: { 
+ extensible: true,  
+ allowNewDatasources: false,  
+ dataSources: ['Item'], 
+ elementSuffix: 'Z10' }
+
+define view entity Z10_E_TRITEM as select from z10_tritem as Item
+{
+    key item_uuid as ItemUuid 
+  
+}
