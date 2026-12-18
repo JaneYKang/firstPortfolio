@@ -1,0 +1,4 @@
+@EndUserText.label: 'log'
+define service Z10_TRAVELLOG {
+  expose Z10_C_TRAVELLOG;
+}
