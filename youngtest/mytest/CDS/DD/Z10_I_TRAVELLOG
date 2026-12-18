@@ -1,0 +1,16 @@
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Log for Created Travels'
+@Metadata.ignorePropagatedAnnotations: true
+define root view entity Z10_I_TRAVELLOG
+  provider contract transactional_interface
+  as projection on Z10_R_TRAVELLOG
+
+  {
+    key UUID,
+        AgencyID,
+        TravelID,
+        Origin,
+        ChangedAt,
+        ChangedBy,
+        LocChangedAt
+  }
