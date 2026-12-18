@@ -1,0 +1,5 @@
+@EndUserText.label: 'travel service definition'
+define service Z10_travel {
+  expose Z10_C_Travel;
+  expose Z10_C_TRAVELITEM;
+}
