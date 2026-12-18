@@ -1,0 +1,11 @@
+@Metadata.layer:  #CUSTOMER
+annotate entity Z10_C_TRAVELITEM
+    with 
+{
+    @Consumption.valueHelpDefinition: [  
+      { entity: { name:    '/LRN/437_I_ClassStdVH',          
+          element: 'ClassID' } } ]
+    @UI: {    lineItem:       [ { position: 65, importance: #HIGH } ],  
+             identification: [ { position: 65, importance: #HIGH } ] }
+     zzclassz10 ; 
+}
