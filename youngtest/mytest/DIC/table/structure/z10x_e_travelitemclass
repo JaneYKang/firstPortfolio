@@ -1,0 +1,7 @@
+@EndUserText.label : 'ext add'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+extend type z10_s_ext_tritem with z10x_e_travelitemclass {
+
+  zzclassz10 : /lrn/class_id;
+
+}
