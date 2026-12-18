@@ -1,0 +1,7 @@
+@EndUserText.label : 'SAP Extension Structure'
+@AbapCatalog.enhancement.category : #EXTENSIBLE_CHARACTER
+define structure z10_s_ext_tritem {
+
+  dummy : abap.char(1);
+
+}
