@@ -1,0 +1,18 @@
+@EndUserText.label : 'item structure'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+define structure z10_s_tritemx {
+
+  key item_uuid        : xfeld not null;
+  agency_id            : xfeld;
+  travel_id            : xfeld;
+  carrier_id           : xfeld;
+  connection_id        : xfeld;
+  flight_date          : xfeld;
+  booking_id           : xfeld;
+  passenger_first_name : xfeld;
+  passenger_last_name  : xfeld;
+  changed_at           : xfeld;
+  changed_by           : xfeld;
+  loc_changed_at       : xfeld;
+
+}
