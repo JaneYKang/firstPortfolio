@@ -1,0 +1,17 @@
+@EndUserText.label : 'Log'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table z10_trlog {
+
+  key client     : abap.clnt not null;
+  key uuid       : sysuuid_x16 not null;
+  agency_id      : /dmo/agency_id;
+  travel_id      : /dmo/travel_id;
+  origin         : abp_root_entity_name;
+  changed_at     : abp_lastchange_tstmpl;
+  changed_by     : abp_lastchange_user;
+  loc_changed_at : abp_locinst_lastchange_tstmpl;
+
+}
