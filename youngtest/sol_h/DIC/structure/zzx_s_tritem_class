@@ -1,0 +1,7 @@
+@EndUserText.label : 'Extend Travel Item with Booking Class (DB-Tables)'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+extend type /lrn/437h_s_ext_tritem with /lrn/zzx_s_tritem_class {
+
+  /lrn/classzit : /lrn/class_id;
+
+}
