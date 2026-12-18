@@ -1,0 +1,7 @@
+projection;
+strict ( 2 );
+
+define behavior for Z10_C_TRAVELLOG alias TravelLog
+use etag
+{
+}
