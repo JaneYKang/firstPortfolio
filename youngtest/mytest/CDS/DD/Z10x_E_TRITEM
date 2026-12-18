@@ -1,0 +1,3 @@
+extend view entity Z10_E_TRITEM with {
+   Item.zzclassz10 as ZZClassZ10    
+}
